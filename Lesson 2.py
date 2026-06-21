@@ -1,0 +1,5 @@
+print("Welcome to python programming")
+print(4)
+print("Python is a beginner programming language\n")
+print("hello", 5)
+print("hello", end="*")
